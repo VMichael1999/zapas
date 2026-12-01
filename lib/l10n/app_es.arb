@@ -1,0 +1,511 @@
+{
+  "@@locale": "es",
+  "appName": "Zapas",
+  "splashWordmark": "ZAPAS",
+  "splashSubtitle": "CALZADO PREMIUM",
+  "skip": "Saltar",
+  "next": "Siguiente",
+  "start": "Empezar",
+  "onbTitle1": "Todas las marcas,\nun solo lugar",
+  "onbDesc1": "Nike, adidas, Puma, New Balance y Jordan. Lo nuevo de cada una, el mismo día que sale.",
+  "onbTitle2": "Tu talla,\nsin adivinar",
+  "onbDesc2": "Guardamos tu número y te avisamos cuando vuelve el stock del modelo que querías.",
+  "onbTitle3": "Llega cuando\nte conviene",
+  "onbDesc3": "Estándar en tres días o exprés para mañana. Sigues la caja paso a paso desde la app.",
+  "signIn": "Ingresar",
+  "createAccount": "Crear cuenta",
+  "welcomeBackTitle": "Hola de nuevo",
+  "welcomeBackSubtitle": "Tus favoritos y tus tallas te están esperando.",
+  "letsStartTitle": "Empecemos",
+  "letsStartSubtitle": "Crea tu cuenta y guarda tus tallas favoritas.",
+  "nameLabel": "Nombre",
+  "emailLabel": "Correo",
+  "passwordLabel": "Contraseña",
+  "showPassword": "Ver contraseña",
+  "hidePassword": "Ocultar contraseña",
+  "forgotPassword": "¿Olvidaste tu contraseña?",
+  "forgotPasswordSent": "Te enviamos un enlace a {email}",
+  "@forgotPasswordSent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "appleLabel": "Apple",
+  "googleLabel": "Google",
+  "signingInWith": "Ingresando con {provider}…",
+  "@signingInWith": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "enterAsGuest": "Entrar como invitado",
+  "welcomeUser": "Bienvenido, {name}",
+  "@welcomeUser": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionClosed": "Sesión cerrada",
+  "greeting": "Buenas, corredor",
+  "profile": "Perfil",
+  "search": "Buscar",
+  "bag": "Bolsa",
+  "heroTitle": "Estrena la colección de verano",
+  "seeAll": "Ver todo",
+  "featured": "Destacados",
+  "stores": "Tiendas",
+  "popular": "Populares",
+  "filter": "Filtrar",
+  "favorite": "Favorito",
+  "addToBag": "Agregar a la bolsa",
+  "add": "Agregar",
+  "back": "Atrás",
+  "explore": "Explorar",
+  "filters": "Filtros",
+  "searchPlaceholder": "Modelo, marca o uso",
+  "modelsCount": "{count, plural, =1{1 modelo} other{{count} modelos}}",
+  "@modelsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelsCountInBrand": "{count, plural, =1{1 modelo en {brand}} other{{count} modelos en {brand}}}",
+  "@modelsCountInBrand": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "brand": {
+        "type": "String"
+      }
+    }
+  },
+  "modelsCountByUsage": "{count, plural, =1{1 modelo de {usage}} other{{count} modelos de {usage}}}",
+  "@modelsCountByUsage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "usage": {
+        "type": "String"
+      }
+    }
+  },
+  "emptySearchTitle": "Nada con ese nombre",
+  "emptySearchDesc": "Prueba con “running”, “urbana” o el nombre de una marca.",
+  "usage": "Uso",
+  "sortBy": "Ordenar por",
+  "seeResults": "Ver resultados",
+  "close": "Cerrar",
+  "usageAll": "Todas",
+  "usageRunning": "Running",
+  "usageUrban": "Urbana",
+  "usageTrail": "Trail",
+  "usageTraining": "Training",
+  "sortRelevance": "Relevancia",
+  "sortPriceAsc": "Menor precio",
+  "sortPriceDesc": "Mayor precio",
+  "sortRating": "Mejor calificadas",
+  "reviewsSummary": "· {count} opiniones · {category}",
+  "@reviewsSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "colorLabel": "Color: {color}",
+  "@colorLabel": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "sizeLabel": "Talla",
+  "sizeGuide": "Guía de tallas",
+  "aboutModel": "Sobre el modelo",
+  "shipping": "Envío",
+  "shippingArrival": "Llega en 3 a 5 días",
+  "shippingStandardInfo": "Envío estándar {cost} · gratis sobre {threshold}",
+  "@shippingStandardInfo": {
+    "placeholders": {
+      "cost": {
+        "type": "String"
+      },
+      "threshold": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseSizeTitle": "Elige tu talla",
+  "viewFullDetail": "Ver el detalle completo",
+  "addedToBagToast": "{name}, talla {size}, en tu bolsa",
+  "@addedToBagToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "savedToFavoritesToast": "{name} guardada en favoritos",
+  "@savedToFavoritesToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "removedFromFavoritesToast": "{name} salió de favoritos",
+  "@removedFromFavoritesToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sizeGuideIntro": "Mide tu pie descalzo, del talón al dedo más largo, al final del día.",
+  "sizeGuideColEu": "EU",
+  "sizeGuideColLength": "Largo",
+  "sizeGuideColUs": "US",
+  "sizeGuideCm": "{cm} cm",
+  "@sizeGuideCm": {
+    "placeholders": {
+      "cm": {
+        "type": "String"
+      }
+    }
+  },
+  "sizeGuideTip": "Si estás entre dos tallas, sube media: los modelos de running calzan justos.",
+  "reviewsTitle": "Opiniones",
+  "reviewsCount": "{count} opiniones",
+  "@reviewsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "verifiedReviewsNote": "Solo publican opiniones las cuentas con una compra verificada.",
+  "favoritesTitle": "Favoritos",
+  "savedCount": "{count, plural, =1{1 guardada} other{{count} guardadas}}",
+  "@savedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyFavoritesTitle": "Todavía no guardas nada",
+  "emptyFavoritesDesc": "Toca el corazón en cualquier modelo y lo encuentras acá.",
+  "exploreModels": "Explorar modelos",
+  "yourBagTitle": "Tu bolsa",
+  "clearBagAction": "Vaciar",
+  "bagLineMeta": "{brand} · {color} · talla {size}",
+  "@bagLineMeta": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      },
+      "color": {
+        "type": "String"
+      },
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "removeOne": "Quitar uno",
+  "addOne": "Agregar uno",
+  "subtotal": "Subtotal",
+  "free": "Gratis",
+  "total": "Total",
+  "continueWithTotal": "Continuar · {total}",
+  "@continueWithTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyBagTitle": "Tu bolsa está vacía",
+  "emptyBagDesc": "Elige un modelo, tu color y tu talla y vuelve acá.",
+  "seeModels": "Ver modelos",
+  "clearBagDialogTitle": "¿Vaciar la bolsa?",
+  "clearBagDialogDesc": "{count, plural, =1{Se quita el par que tienes elegido.} other{Se quitan los {count} pares que tienes elegidos.}}",
+  "@clearBagDialogDesc": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearBagConfirm": "Vaciar la bolsa",
+  "bagClearedToast": "Bolsa vacía",
+  "cancel": "Cancelar",
+  "checkoutTitle": "Pago",
+  "deliverTo": "Entregar en",
+  "payWith": "Pagar con",
+  "coupon": "Cupón",
+  "couponCodeVerano": "VERANO10",
+  "couponAppliedSubtitle": "Aplicado: 10% menos",
+  "couponTapToApply": "Toca para aplicar 10% de descuento",
+  "couponAppliedToast": "Cupón VERANO10 aplicado",
+  "couponRemovedToast": "Cupón quitado",
+  "subtotalPairs": "{count, plural, =1{Subtotal (1 par)} other{Subtotal ({count} pares)}}",
+  "@subtotalPairs": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "payAmount": "Pagar {total}",
+  "@payAmount": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "orderConfirmedTitle": "Pedido {id} confirmado",
+  "@orderConfirmedTitle": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "orderConfirmedDesc": "Te avisamos cuando salga del almacén.\nLlega a {district} por envío {shipping}.",
+  "@orderConfirmedDesc": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      },
+      "shipping": {
+        "type": "String"
+      }
+    }
+  },
+  "trackMyOrder": "Seguir mi pedido",
+  "backToHome": "Volver al inicio",
+  "orderTitle": "Pedido {id}",
+  "@orderTitle": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "stageConfirmed": "Confirmado",
+  "stagePacked": "Empacado",
+  "stageOnTheWay": "En camino",
+  "stageDelivered": "Entregado",
+  "trackingHeadline0": "Preparando tu pedido",
+  "trackingHeadline1": "Empacado y listo",
+  "trackingHeadline2": "Rodando hacia ti",
+  "trackingHeadline3": "Entregado",
+  "trackingSub0": "Estamos separando tus pares en el almacén.",
+  "trackingSub1": "Tu caja está sellada, sale hoy mismo.",
+  "trackingSub2": "Nahuel lo lleva. Llega hoy entre 5 y 7 p.m.",
+  "trackingSub3": "Entregado el {date}. Que las disfrutes.",
+  "@trackingSub3": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "courierName": "Nahuel Quispe",
+  "courierDetails": "Reparto · placa A4K-220",
+  "whatsComing": "Lo que viene",
+  "orderLineMeta": "Talla {size} · {color} · ×{qty}",
+  "@orderLineMeta": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      },
+      "color": {
+        "type": "String"
+      },
+      "qty": {
+        "type": "int"
+      }
+    }
+  },
+  "addressLabel": "Dirección",
+  "totalPaid": "Total pagado",
+  "myOrdersTitle": "Mis pedidos",
+  "inProgress": "En curso",
+  "orderCardMeta": "{count, plural, =1{{date} · 1 par} other{{date} · {count} pares}}",
+  "@orderCardMeta": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "edit": "Editar",
+  "purchasesSection": "Compras",
+  "preferencesSection": "Preferencias",
+  "addressesTitle": "Direcciones",
+  "paymentMethodsTitle": "Métodos de pago",
+  "mySize": "Mi talla",
+  "mySizeValue": "{size} EU",
+  "@mySizeValue": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "notificationsTitle": "Avisos",
+  "newCountTag": "{count, plural, =0{Al día} =1{1 nuevo} other{{count} nuevos}}",
+  "@newCountTag": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "couponsTitle": "Cupones",
+  "activeCouponsTag": "{count, plural, =1{1 activo} other{{count} activos}}",
+  "@activeCouponsTag": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logout": "Cerrar sesión",
+  "logoutConfirmTitle": "¿Cerrar sesión?",
+  "logoutConfirmDesc": "Vas a volver a la pantalla de ingreso. Tus favoritos quedan guardados en tu cuenta.",
+  "editProfileTitle": "Editar perfil",
+  "changePhoto": "Cambiar foto",
+  "changePhotoPendingToast": "Cambiar foto: pendiente en el prototipo",
+  "phoneLabel": "Teléfono",
+  "sizeEuLabel": "Talla EU",
+  "widthLabel": "Ancho",
+  "saveChanges": "Guardar cambios",
+  "profileUpdatedToast": "Perfil actualizado",
+  "defaultSuffix": " · predeterminada",
+  "defaultMascSuffix": " · predeterminado",
+  "tapAddressDefaultHint": "Toca una dirección para dejarla como predeterminada.",
+  "prototypeDemoDataHint": "Prototipo: los datos son de demostración.",
+  "newAddressTitle": "Nueva dirección",
+  "addressNameLabel": "Nombre de la dirección",
+  "streetNumberLabel": "Calle y número",
+  "aptInteriorLabel": "Dpto. / interior",
+  "districtLabel": "Distrito",
+  "referenceLabel": "Referencia",
+  "setAsDefaultTitle": "Dejarla como predeterminada",
+  "setAsDefaultDesc": "Se usará en tus próximos pedidos",
+  "saveAddress": "Guardar dirección",
+  "addressSavedToast": "Dirección guardada",
+  "newCardTitle": "Nueva tarjeta",
+  "cardNumberLabel": "Número de la tarjeta",
+  "cardHolderLabel": "Titular",
+  "cardExpiryLabel": "Vence",
+  "cardCvvLabel": "CVV",
+  "saveCard": "Guardar tarjeta",
+  "cardSavedToast": "Tarjeta guardada",
+  "cardPrototypeHint": "Prototipo: no se envía ni se almacena ningún dato real.",
+  "markAllRead": "Marcar leídos",
+  "notificationsMarkedReadToast": "Avisos marcados como leídos",
+  "useCoupon": "Usar",
+  "usedCoupon": "Usado",
+  "couponReadyToast": "Cupón {code} listo para tu próximo pedido",
+  "@couponReadyToast": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "couponsNote": "Un cupón por pedido. Se aplica al final, en la pantalla de pago.",
+  "discountOff": "-{percent}%",
+  "@discountOff": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "brandAndCategory": "{brand} · {category}",
+  "@brandAndCategory": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      },
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "brandAndColor": "{brand} · {color}",
+  "@brandAndColor": {
+    "placeholders": {
+      "brand": {
+        "type": "String"
+      },
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "couponMeta": "{title} · {subtitle}",
+  "@couponMeta": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "subtitle": {
+        "type": "String"
+      }
+    }
+  },
+  "discountNegative": "−{amount}",
+  "@discountNegative": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cardPreviewMask": "•••• •••• •••• {last4}",
+  "@cardPreviewMask": {
+    "placeholders": {
+      "last4": {
+        "type": "String"
+      }
+    }
+  },
+  "cardPreviewFooter": "{holder} · {expiry}",
+  "@cardPreviewFooter": {
+    "placeholders": {
+      "holder": {
+        "type": "String"
+      },
+      "expiry": {
+        "type": "String"
+      }
+    }
+  }
+}
